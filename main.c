@@ -612,9 +612,9 @@ static int loadAdmin(char *username, char *stored, size_t size)
     FILE *file = fopen(ADMIN_FILE, "r");
 
     if (file == NULL) {
-        printf("%s not found. Creating default account: admin / 1234\n", ADMIN_FILE);
+        printf("%s not found. Creating default account: admin / admin1\n", ADMIN_FILE);
         printf("Please change the password from the main menu.\n");
-        writeAdmin("admin", "1234");
+        writeAdmin("admin", "admin1");
         file = fopen(ADMIN_FILE, "r");
         if (file == NULL)
             return 0;

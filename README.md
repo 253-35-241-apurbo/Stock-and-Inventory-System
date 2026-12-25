@@ -35,7 +35,7 @@ Keep the `.txt` files in the same folder as the program, then run:
 inventory
 ```
 
-Default login: **admin** / **1234** (change it from the main menu).
+Default login: **admin** / **admin1** (change it from the main menu).
 
 ## Data Files
 
